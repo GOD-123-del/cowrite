@@ -1,0 +1,4 @@
+interface:
+  display_name: "共笔 CoWrite"
+  short_description: "一起想清文章要表达什么，写出有个人见解、让读者读得懂的中文文章"
+  default_prompt: "用 $cowrite 和我一起梳理这篇文章的立意，指出我可能忽略的地方，先讨论，暂不写正文。"
